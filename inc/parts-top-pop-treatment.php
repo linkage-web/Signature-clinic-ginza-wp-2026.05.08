@@ -22,6 +22,7 @@
                 <option value="<?php bloginfo('url'); ?>/menu/artmake/">アートメイク</option>
                 <option value="<?php bloginfo('url'); ?>/menu/bodymake/">ボディメイク・フェイシャルエステ『フォースカッター』</option>
                 <option value="<?php bloginfo('url'); ?>/menu/yonirf/">フェム(膣)ケア『ヨニRF』</option>
+                <option value="<?php bloginfo('url'); ?>/menu/earrings/">ピアス</option>
             </optgroup>
             <optgroup label="《美容外科治療》">
                 <!-- <option value="<?php bloginfo('url'); ?>/menu/double-eyelid-buried/">二重 埋没法</option> -->

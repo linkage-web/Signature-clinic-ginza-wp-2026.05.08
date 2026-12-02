@@ -1264,6 +1264,10 @@
                 <div class="p-head">医療用ステンレス</div>
                 <div class="p-data">¥2,000<span class="tax-lbl wraptext">(税込¥2,200)</span></div>
               </div>
+              <div class="price-tbl-link">
+                <div class="price-tbl-link-item price-tbl-link-item-01"><a href="<?php bloginfo('url'); ?>/menu/earrings/">ピアスの詳細を見る</a></div>
+                <div class="price-tbl-link-item price-tbl-link-item-02"><a href="https://connect.kireipass.jp/clinics/signature-clinic-ginza/menus?kc_source=HP" target="_blank" rel="noopener noreferrer">カウンセリング予約<br>24時間いつでも予約できます</a></div>
+              </div>
             </div>
           </div>
         </div>
